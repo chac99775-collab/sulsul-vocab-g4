@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """초4 핵심 어휘 60일 완성 · 복습 퀴즈 — 독립 웹페이지(GitHub Pages) 생성기.
 
-`vocab_book_g4/book_data.py`의 v2 확정 데이터(DAY 60일 · 300항목/낱말 340개 ·
+`vocab_book_g4/book_data.py`의 v2 확정 데이터(DAY 60일 · 300항목, 바른 낱말 313개 + 틀린 표기 27개 ·
 비슷/반대 배지 260개 · 4지선다 2 + O/X 1 = 180문항)를 읽어
 `web_vocab_g4/web_src.html` 템플릿에 심고 `web_vocab_g4/index.html`로 내보낸다.
 """
